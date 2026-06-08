@@ -15,7 +15,8 @@ const Navbar: React.FC = () => {
         <div className="hidden md:flex items-center space-x-8">
           <Link to="/" className="text-gray-700 hover:text-blue-600 font-medium">首页</Link>
           <Link to="/courses" className="text-gray-700 hover:text-blue-600 font-medium">课程</Link>
-          <Link to="/learning" className="text-gray-700 hover:text-blue-600 font-medium">学习中心</Link>
+          <Link to="/learning" className="text-gray-700 hover:text-blue-600 font-medium">Python测试器</Link>
+          <Link to="/projects" className="text-gray-700 hover:text-blue-600 font-medium">实训项目</Link>
           <Link to="/achievements" className="text-gray-700 hover:text-blue-600 font-medium">成就</Link>
           <Link to="/profile" className="text-gray-700 hover:text-blue-600 font-medium">个人中心</Link>
         </div>
